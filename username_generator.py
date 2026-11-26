@@ -1,0 +1,10 @@
+first_name = input("Enter is your first name: ")
+print(first_name)
+last_name = input("Enter is your last name: ")
+print(last_name)
+fav_num = input("Enter your favorite number: ")
+print(fav_num)
+username = first_name + last_name + fav_num
+username = username.replace(" ", "")
+username = username.lower()
+print(username)
